@@ -1,0 +1,3 @@
+{"candidate_id":"cand_line_0001","label":"walkway","action":"keep","confidence":0.93,"reason":"连续内部通道，两侧有建筑且连接宅间路网"}
+{"candidate_id":"cand_line_0002","label":"building_outline","action":"drop","confidence":0.88,"reason":"闭合矩形白线，与建筑轮廓一致且不连接道路"}
+{"candidate_id":"cand_line_0003","label":"unknown","action":"review","confidence":0.41,"reason":"局部被注记遮挡，无法确认是否连续"}

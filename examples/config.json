@@ -1,0 +1,13 @@
+{
+  "image": "path/to/map.tif",
+  "lines": "path/to/candidates.geojson",
+  "output_dir": "outputs/run_001",
+  "crop_size": 256,
+  "batch_size": 12,
+  "agent_name": "road-extraction-agent",
+  "parameters_approved_by": null,
+  "review_decisions": null,
+  "review_approved_by": null,
+  "approved_repair_ids": [],
+  "repairs_approved_by": "human"
+}
